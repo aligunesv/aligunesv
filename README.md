@@ -1,41 +1,27 @@
-<h1 align="center">Hi 👋, I'm Ali Ihsan Gunes</h1>
-<h3 align="center">Infrastructure Engineer | DevOps & Cloud Automation</h3>
+Hi, I'm **Ali**, a Systems Administrator & Fullstack Engineer based in Istanbul.
+I keep Windows & Linux servers alive by day and build web apps, CLI tools, and AI-powered projects by night.
 
-## 🚀 About Me
-- Infrastructure Engineer focused on **DevOps and cloud automation**
-- Experienced in managing **Linux-based production systems**
-- Building and deploying **containerized applications with Docker**
-- Designing **CI/CD pipelines and automated deployment workflows**
-- Working with **AWS cloud infrastructure (S3, CloudFront, IAM)**
+[Resume](https://aligunes.me) · [Writing](https://aligunes.me/blog) · [LinkedIn](https://linkedin.com/in/aligunesv1) · [X](https://x.com/aligunesimv)
 
-## 🛠️ Core Stack
-- **Infrastructure:** Linux, Windows Server  
-- **DevOps:** Docker, CI/CD (GitHub Actions)  
-- **Cloud:** AWS (S3, CloudFront, Route 53, IAM)  
-- **Monitoring:** Prometheus, Grafana, Loki  
-- **Security:** Fail2Ban, UFW, Authelia, CrowdSec  
+---
 
-## 🔥 Featured Projects
-### 🔹 AWS Cloud Infrastructure with CI/CD
-- Production-grade static architecture using S3 + CloudFront
-- Automated deployments with GitHub Actions
-- Secure access control with IAM & OAC  
-👉 https://aligunes.cloud
+### Selected Work
 
-### 🔹 Production-Grade Self-Hosted Infrastructure
-- Zero Trust architecture with Authelia (SSO + 2FA)
-- Monitoring stack (Prometheus, Grafana, Loki)
-- Automated backups, vulnerability scanning, alerting
+- **[bestsaas.design](https://bestsaas.design?utm_source=aligunesv_github)**: Curated SaaS design inspiration platform with an isolated Playwright screenshot & metadata scraper. `Next.js 15` `PostgreSQL` `Redis` `Docker`
+- **[bpdf](https://github.com/aligunesv/bpdf)**: 603 KB zero-dependency PDF → Markdown CLI written in Blood (`anomalyco/blood`), 225× faster than `pdfplumber`.
+- **[domainrank.net](https://domainrank.net)**: Domain intelligence & due-diligence SaaS (RDAP/WHOIS, DNS, SSL, Wayback) with async queue workers on a single VPS. `Next.js` `NestJS` `BullMQ`
 
-### 🔹 End-to-End DevOps Deployment (ozgoraloptik.com)
-- Dockerized full-stack application
-- CI/CD pipeline with GitHub Actions
-- Hardened Linux server (UFW, Fail2Ban, SSH security)
+### Production & Stack
 
-## 📫 Contact
-- LinkedIn: https://linkedin.com/in/aligunesv1  
-- GitHub: https://github.com/aligunesv  
-- Website: https://aligunes.me  
+| Area | Focus |
+| :--- | :--- |
+| **Day Job** | Windows Server, AD/GPO, Exchange 2019 DAG (`2.3 TB` / `13 DBs`), Veeam, `300+` users |
+| **Linux & Cloud** | Ubuntu/Debian, Docker, Nginx & Caddy, Cloudflare WAF, Authelia (SSO/2FA), CrowdSec, Prometheus/Loki/Grafana |
+| **Code** | PowerShell, Bash, TypeScript, Next.js, NestJS, Node.js, PostgreSQL, Redis |
 
-## 🎯 Goal
-Actively seeking **Infrastructure Engineer / Junior DevOps roles in Europe (relocation ready)**.
+### Recent Notes
+
+- [I Built a PDF-to-Markdown CLI in Blood Lang](https://aligunes.me/blog/blood-lang-first-impressions-building-bpdf-pdf-to-markdown)
+- [Lightweight Observability Stack on a Single VPS](https://aligunes.me/blog/single-host-observability-prometheus-loki-grafana-uptime-kuma)
+- [Fixing PostgreSQL Collation Mismatches & Multi-DB Backups](https://aligunes.me/blog/fixing-postgresql-collation-version-mismatch-and-multi-db-backups)
+- [Self-Hosted SSO with Authelia & Forward Auth](https://aligunes.me/blog/self-hosted-sso-zero-trust-authelia-reverse-proxy)
