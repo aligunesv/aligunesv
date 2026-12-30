@@ -7,7 +7,7 @@ I keep Windows & Linux servers alive by day and build web apps, CLI tools, and A
 
 ### Selected Work
 
-- **[bestsaas.design](https://bestsaas.design?utm_source=aligunesv_github)**: Curated SaaS design inspiration platform with an isolated Playwright screenshot & metadata scraper. `Next.js 15` `PostgreSQL` `Redis` `Docker`
+- **[bestsaas.design](https://bestsaas.design?utm_source=aligunesv_github)**: Curated SaaS design inspiration platform with an isolated Playwright screenshot & metadata scraper. `Next.js` `PostgreSQL` `Redis` `Docker`
 - **[bpdf](https://github.com/aligunesv/bpdf)**: 603 KB zero-dependency PDF → Markdown CLI written in Blood (`anomalyco/blood`), 225× faster than `pdfplumber`.
 - **[domainrank.net](https://domainrank.net)**: Domain intelligence & due-diligence SaaS (RDAP/WHOIS, DNS, SSL, Wayback) with async queue workers on a single VPS. `Next.js` `NestJS` `BullMQ`
 
